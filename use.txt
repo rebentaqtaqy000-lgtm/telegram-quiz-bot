@@ -1,0 +1,50 @@
+That is a great idea. Renaming it makes it much easier to manage.
+
+Here is exactly how to take that quiz_bot.py file from your computer and make it run on PythonAnywhere so it stays online.
+
+Step 1: Upload the File
+Log in to your PythonAnywhere Dashboard.
+
+Click on the "Files" tab at the top right.
+
+Look for the button that says "Upload a file".
+
+Click it, select your quiz_bot.py from your computer, and upload it.
+
+You should now see quiz_bot.py listed in the "Files" section.
+
+Step 2: Open a Console
+Click on the "Consoles" tab at the top.
+
+Under the section "Start a new console:", click on "Bash".
+
+A black screen (terminal) will load. This is where you control the server.
+
+Step 3: Install the Library
+You need to install the Telegram tool on this server, just like you did on your computer. Type this command into the black screen and press Enter:
+
+Bash
+
+pip install python-telegram-bot
+(Wait for it to finish. It might take a minute.)
+
+Step 4: Run the Bot
+Now, tell the server to run your file. Type this command and press Enter:
+
+Bash
+
+python quiz_bot.py
+If it works, you will see: Bot is running with Menu Button... Press Ctrl+C to stop.
+
+Congratulations! Your bot is now live on the server.
+
+⚠️ Critical Rule for Free Accounts
+Since you are likely using a Free PythonAnywhere account, there is one catch:
+
+Do not close the browser tab with the black console window.
+
+If you close that window, the bot will stop running after a while.
+
+The Fix: You can leave the tab open on your phone or computer, OR you can just log in once a day to restart it if it stops.
+
+(If you ever want it to run 24/7 automatically without you looking at it, that is a paid feature on PythonAnywhere called "Always-on tasks", but for now, the free method works fine for testing!)
